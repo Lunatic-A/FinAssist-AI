@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FinAssist AI</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container-fluid">
+
+    <div class="row vh-100">
+
+        <!-- ================= SIDEBAR ================= -->
+
+        <div class="col-lg-3 sidebar d-none d-lg-flex flex-column">
+
+            <div>
+
+                <div class="logo">
+
+                    <i class="fa-solid fa-building-columns"></i>
+
+                    <span>FinAssist AI</span>
+
+                </div>
+
+                <p class="tagline">
+                    Smart Banking Assistant
+                </p>
+
+                <hr>
+
+                <h6 class="sidebar-title">
+                    Features
+                </h6>
+
+                <ul class="feature-list">
+
+                    <li><i class="fa-solid fa-check"></i> NLP Powered</li>
+
+                    <li><i class="fa-solid fa-check"></i> TF-IDF Search</li>
+
+                    <li><i class="fa-solid fa-check"></i> Cosine Similarity</li>
+
+                    <li><i class="fa-solid fa-check"></i> Instant Responses</li>
+
+                </ul>
+
+                <hr>
+
+                <h6 class="sidebar-title">
+                    Quick Questions
+                </h6>
+
+                <div class="d-grid gap-2">
+
+                    <button class="btn btn-outline-light"
+                        onclick="quickQuestion('How can I open a bank account?')">
+                        Open Account
+                    </button>
+
+                    <button class="btn btn-outline-light"
+                        onclick="quickQuestion('How can I check my account balance?')">
+                        Check Balance
+                    </button>
+
+                    <button class="btn btn-outline-light"
+                        onclick="quickQuestion('What is UPI?')">
+                        UPI
+                    </button>
+
+                    <button class="btn btn-outline-light"
+                        onclick="quickQuestion('How do I apply for a debit card?')">
+                        Debit Card
+                    </button>
+
+                    <button class="btn btn-outline-light"
+                        onclick="quickQuestion('How can I apply for a personal loan?')">
+                        Personal Loan
+                    </button>
+
+                    <button class="btn btn-outline-light"
+                        onclick="quickQuestion('How do I reset my internet banking password?')">
+                        Reset Password
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- ================= CHAT AREA ================= -->
+
+        <div class="col-lg-9 col-12 chat-section">
+
+            <div class="chat-card">
+
+<!-- ================= HEADER ================= -->
+
+<div class="chat-header d-flex justify-content-between align-items-center">
+
+    <div class="d-flex align-items-center">
+
+        <div class="bot-avatar">
+
+            <i class="fa-solid fa-robot"></i>
+
+        </div>
+
+        <div>
+
+            <h4 class="mb-0">
+                FinAssist AI
+            </h4>
+
+            <div class="online-status">
+
+                <span class="online-dot"></span>
+
+                <span>Online</span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <button
+        class="btn btn-danger btn-sm px-3"
+        onclick="clearChat()">
+
+        <i class="fa-solid fa-trash"></i>
+
+        Clear Chat
+
+    </button>
+
+</div>
+                <!-- Chat -->
+
+                <div id="chat-box">
+
+                    <div class="message bot-message">
+
+                        <i class="fa-solid fa-robot me-2"></i>
+
+                        <b>Welcome to FinAssist AI!</b>
+
+                        <br><br>
+
+                        I'm here to help you with your banking questions.
+
+                        <br><br>
+
+                        You can ask me about:
+
+                        <ul class="welcome-list">
+
+                            <li>🏦 Account Opening</li>
+
+                            <li>💳 Debit & Credit Cards</li>
+
+                            <li>💰 Loans</li>
+
+                            <li>📲 UPI</li>
+
+                            <li>🌐 Internet Banking</li>
+
+                            <li>🔐 Password Reset</li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+                <!-- Prompt Chips -->
+
+                <div class="prompt-area">
+
+                    <button class="prompt-btn"
+                        onclick="quickQuestion('How can I open a bank account?')">
+                        Open Account
+                    </button>
+
+                    <button class="prompt-btn"
+                        onclick="quickQuestion('What is UPI?')">
+                        UPI
+                    </button>
+
+                    <button class="prompt-btn"
+                        onclick="quickQuestion('How can I check my account balance?')">
+                        Balance
+                    </button>
+
+                    <button class="prompt-btn"
+                        onclick="quickQuestion('How do I reset my internet banking password?')">
+                        Password
+                    </button>
+
+                </div>
+
+                <!-- Input -->
+
+                <div class="chat-input">
+
+                    <input
+                        type="text"
+                        id="user-input"
+                        class="form-control"
+                        placeholder="Ask a banking question...">
+
+                    <button
+                        class="btn btn-primary send-btn"
+                        onclick="sendMessage()">
+
+                        <i class="fa-solid fa-paper-plane"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>

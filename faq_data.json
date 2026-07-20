@@ -1,0 +1,158 @@
+[
+  {
+    "question": "Hi",
+    "answer": "Hello! 👋 Welcome to FinAssist AI. How can I help you with your banking needs today?"
+},
+{
+    "question": "Hello",
+    "answer": "Hi there! 😊 I'm FinAssist AI. Ask me anything related to banking services."
+},
+{
+    "question": "Hey",
+    "answer": "Hey! 👋 I'm here to assist you with banking-related questions."
+},
+{
+    "question": "Good",
+    "answer": "Thank you so much! 😊 I'm happy you found my assistance useful."
+},
+{
+    "question": "What is Your Name?",
+    "answer": "I'm FinAssist AI, your smart banking assistant. I can answer questions about accounts, cards, loans, UPI, internet banking, and more."
+},
+{
+    "question": "Good morning",
+    "answer": "Good morning! ☀️ Welcome to FinAssist AI. How may I assist you today?"
+},
+{
+    "question": "Good afternoon",
+    "answer": "Good afternoon! 😊 How can I help you with your banking queries?"
+},
+{
+    "question": "Good evening",
+    "answer": "Good evening! 🌙 I'm FinAssist AI. What banking assistance do you need?"
+},
+{
+    "question": "How are you",
+    "answer": "I'm doing great, thank you for asking! 😊 I'm always ready to help you with your banking questions."
+},
+{
+    "question": "Who are you",
+    "answer": "I'm FinAssist AI, your smart banking assistant. I can answer questions about accounts, cards, loans, UPI, internet banking, and more."
+},
+{
+    "question": "What can you do",
+    "answer": "I can help you with account opening, debit and credit cards, UPI, internet banking, password reset, loans, ATM services, and other common banking questions."
+},
+{
+    "question": "Thank you",
+    "answer": "You're most welcome! 😊 I'm happy I could help. If you have any more banking questions, feel free to ask."
+},
+{
+    "question": "Thanks",
+    "answer": "You're welcome! Have a wonderful day. 😊"
+},
+{
+    "question": "Great",
+    "answer": "I'm glad I could help! 😊 Let me know if you have any other banking-related questions."
+},
+{
+    "question": "Excellent",
+    "answer": "Thank you so much! 😊 I'm happy you found my assistance useful."
+},
+{
+    "question": "Good job",
+    "answer": "Thank you! 😊 Your appreciation means a lot. I'm always here to help."
+},
+{
+    "question": "Awesome",
+    "answer": "Thank you! 😄 I'm glad you liked my assistance."
+},
+{
+    "question": "Bye",
+    "answer": "Goodbye! 👋 Thank you for using FinAssist AI. Have a wonderful day!"
+},
+{
+    "question": "See you",
+    "answer": "See you soon! 😊 Feel free to return anytime you need banking assistance."
+},
+  {
+    "question": "How can I open a bank account?",
+    "answer": "You can open a savings or current account by visiting the nearest branch with valid KYC documents or by applying online through the bank's website."
+  },
+  {
+    "question": "What documents are required to open a bank account?",
+    "answer": "You need proof of identity, proof of address, PAN card, and passport-size photographs."
+  },
+  {
+    "question": "How can I check my account balance?",
+    "answer": "You can check your account balance using mobile banking, internet banking, an ATM, SMS banking, or by visiting a branch."
+  },
+  {
+    "question": "How do I apply for a debit card?",
+    "answer": "You can apply for a debit card while opening your account or later through internet banking, mobile banking, or by visiting a branch."
+  },
+  {
+    "question": "What should I do if my debit card is lost?",
+    "answer": "Immediately block your debit card using mobile banking, internet banking, customer care, or by visiting the nearest branch."
+  },
+  {
+    "question": "How can I reset my internet banking password?",
+    "answer": "Click on the 'Forgot Password' option on the internet banking login page and follow the verification process."
+  },
+  {
+    "question": "How do I activate mobile banking?",
+    "answer": "Download the bank's mobile banking app, register using your account details, and complete OTP verification."
+  },
+  {
+    "question": "How can I transfer money online?",
+    "answer": "You can transfer money using NEFT, RTGS, IMPS, or UPI through internet banking or the mobile banking app."
+  },
+  {
+    "question": "What is the minimum balance requirement?",
+    "answer": "The minimum balance requirement depends on the type of account. Please refer to your account details or contact customer support."
+  },
+  {
+    "question": "How do I update my mobile number?",
+    "answer": "You can update your registered mobile number by visiting a branch or through internet banking if the service is available."
+  },
+  {
+    "question": "How can I apply for a personal loan?",
+    "answer": "You can apply for a personal loan online through the bank's website or by visiting the nearest branch with the required documents."
+  },
+  {
+    "question": "How do I apply for a credit card?",
+    "answer": "You can apply for a credit card online, through mobile banking, or by visiting your nearest bank branch."
+  },
+  {
+    "question": "What should I do if an ATM transaction fails?",
+    "answer": "If cash is not dispensed but your account is debited, the amount is usually reversed automatically within a few working days. Contact customer support if the issue persists."
+  },
+  {
+    "question": "How can I find my account number?",
+    "answer": "Your account number is available in your passbook, account statement, cheque book, and mobile banking application."
+  },
+  {
+    "question": "What are the bank's working hours?",
+    "answer": "Most bank branches operate from 10:00 AM to 4:00 PM on weekdays, although timings may vary by branch."
+  },
+  {
+    "question": "How can I contact customer support?",
+    "answer": "You can contact customer support through the bank's toll-free number, email, mobile banking app, or by visiting your nearest branch."
+  },
+  {
+    "question": "How do I register for internet banking?",
+    "answer": "You can register online using your account details or visit your branch to activate internet banking services."
+  },
+  {
+    "question": "What is UPI?",
+    "answer": "UPI (Unified Payments Interface) is a real-time payment system that allows instant money transfers using a mobile device."
+  },
+  {
+    "question": "How do I change my ATM PIN?",
+    "answer": "You can change your ATM PIN using an ATM, internet banking, or the mobile banking application."
+  },
+  {
+    "question": "How can I download my bank statement?",
+    "answer": "Log in to internet banking or the mobile banking app and select the statement download option."
+  }
+]
